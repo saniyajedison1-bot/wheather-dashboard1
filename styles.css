@@ -1,0 +1,10 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+#weatherResult{
+    margin-top: 20px;
+    font-size: 18px;
+}
